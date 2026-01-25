@@ -1,0 +1,474 @@
+
+> election@0.1.0 dev
+> next dev
+
+[32m✔[0m [33mConsole Ninja[0m extension is connected to [33mNext.js[0m, see [36mhttps://tinyurl.com/2vt8jxzw[0m
+⚠ Console Ninja Turbopack support is a PRO feature, [33mcurrently available to community users while in preview[0m
+▲ Next.js 16.1.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://169.254.83.107:3000
+- Environments: .env.local
+
+✓ Starting...
+✓ Ready in 745ms
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+○ Compiling / ...
+Connecting to MongoDB...
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+MongoDB connected successfully
+ GET / 200 in 4.8s (compile: 3.8s, proxy.ts: 388ms, render: 635ms)
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ GET /api/auth/session 200 in 967ms (compile: 912ms, proxy.ts: 9ms, render: 46ms)
+ GET /api/auth/session 200 in 39ms (compile: 14ms, proxy.ts: 12ms, render: 13ms)
+ GET /api/auth/session 200 in 42ms (compile: 10ms, proxy.ts: 20ms, render: 11ms)
+ GET /api/auth/session 200 in 102ms (compile: 67ms, proxy.ts: 18ms, render: 17ms)
+ GET /district/rangpur 200 in 1098ms (compile: 954ms, proxy.ts: 15ms, render: 129ms)
+ GET / 200 in 242ms (compile: 5ms, proxy.ts: 17ms, render: 221ms)
+ GET /district/rangpur/mithapukur 200 in 900ms (compile: 780ms, proxy.ts: 9ms, render: 110ms)
+ GET /district/rangpur/mithapukur/polling 200 in 1031ms (compile: 984ms, proxy.ts: 7ms, render: 40ms)
+ POST /district/rangpur/mithapukur/polling 200 in 65ms (compile: 22ms, proxy.ts: 15ms, render: 29ms)
+[Server] Fetched 0 polling centers for mithapukur
+ POST /district/rangpur/mithapukur/polling 200 in 43ms (compile: 8ms, proxy.ts: 10ms, render: 26ms)
+ POST /district/rangpur/mithapukur/polling 200 in 44ms (compile: 9ms, proxy.ts: 8ms, render: 27ms)
+[Server] Fetched 0 polling centers for mithapukur
+ POST /district/rangpur/mithapukur/polling 200 in 33ms (compile: 9ms, proxy.ts: 9ms, render: 15ms)
+Map check - pollingData length: 0
+Map check - first map URL: undefined
+ GET /district/rangpur/rangpur-sadar/polling 200 in 318ms (compile: 20ms, proxy.ts: 11ms, render: 288ms)
+Map check - pollingData length: 0
+Map check - first map URL: undefined
+ GET /district/rangpur/rangpur-sadar/polling 200 in 216ms (compile: 15ms, proxy.ts: 22ms, render: 180ms)
+ GET / 200 in 257ms (compile: 12ms, proxy.ts: 29ms, render: 216ms)
+ GET /district/gaibandha 200 in 79ms (compile: 17ms, proxy.ts: 21ms, render: 41ms)
+ GET /district/gaibandha/phulchhari 200 in 100ms (compile: 17ms, proxy.ts: 8ms, render: 75ms)
+ GET /district/gaibandha/phulchhari/polling 200 in 68ms (compile: 17ms, proxy.ts: 23ms, render: 28ms)
+ POST /district/gaibandha/phulchhari/polling 200 in 55ms (compile: 15ms, proxy.ts: 21ms, render: 18ms)
+[Server] Fetched 0 polling centers for phulchhari
+ POST /district/gaibandha/phulchhari/polling 200 in 53ms (compile: 8ms, proxy.ts: 26ms, render: 19ms)
+ POST /district/gaibandha/phulchhari/polling 200 in 57ms (compile: 12ms, proxy.ts: 27ms, render: 17ms)
+[Server] Fetched 0 polling centers for phulchhari
+ POST /district/gaibandha/phulchhari/polling 200 in 50ms (compile: 15ms, proxy.ts: 16ms, render: 19ms)
+ GET /district/gaibandha/phulchhari 200 in 77ms (compile: 14ms, proxy.ts: 9ms, render: 54ms)
+ GET /district/gaibandha 200 in 83ms (compile: 21ms, proxy.ts: 8ms, render: 54ms)
+ GET / 200 in 110ms (compile: 7ms, proxy.ts: 11ms, render: 93ms)
+ GET /district/rangpur 200 in 97ms (compile: 25ms, proxy.ts: 14ms, render: 58ms)
+ GET / 200 in 113ms (compile: 7ms, proxy.ts: 14ms, render: 92ms)
+ GET /district/rangpur 200 in 100ms (compile: 17ms, proxy.ts: 20ms, render: 63ms)
+ GET / 200 in 108ms (compile: 4ms, proxy.ts: 10ms, render: 93ms)
+ GET /district/rangpur 200 in 82ms (compile: 16ms, proxy.ts: 22ms, render: 43ms)
+ GET /district/rangpur/pirganj 200 in 110ms (compile: 16ms, proxy.ts: 16ms, render: 78ms)
+ GET /district/rangpur/pirganj/polling 200 in 60ms (compile: 16ms, proxy.ts: 7ms, render: 37ms)
+ POST /district/rangpur/pirganj/polling 200 in 67ms (compile: 18ms, proxy.ts: 19ms, render: 30ms)
+[Server] Fetched 0 polling centers for pirganj
+ POST /district/rangpur/pirganj/polling 200 in 109ms (compile: 20ms, proxy.ts: 24ms, render: 65ms)
+ POST /district/rangpur/pirganj/polling 200 in 73ms (compile: 14ms, proxy.ts: 46ms, render: 14ms)
+[Server] Fetched 0 polling centers for pirganj
+ POST /district/rangpur/pirganj/polling 200 in 46ms (compile: 12ms, proxy.ts: 15ms, render: 19ms)
+Map check - pollingData length: 0
+Map check - first map URL: undefined
+ GET /district/rangpur/pirganj/polling 200 in 383ms (compile: 22ms, proxy.ts: 13ms, render: 349ms)
+ GET /api/auth/session 200 in 191ms (compile: 55ms, proxy.ts: 87ms, render: 49ms)
+ GET /api/auth/session 200 in 176ms (compile: 54ms, proxy.ts: 83ms, render: 38ms)
+ POST /district/rangpur/pirganj/polling 200 in 298ms (compile: 186ms, proxy.ts: 54ms, render: 58ms)
+[Server] Fetched 0 polling centers for pirganj
+ POST /district/rangpur/pirganj/polling 200 in 393ms (compile: 96ms, proxy.ts: 238ms, render: 59ms)
+ GET /login 200 in 150ms (compile: 93ms, proxy.ts: 8ms, render: 49ms)
+ GET /api/auth/providers 200 in 39ms (compile: 13ms, proxy.ts: 20ms, render: 6ms)
+ GET /api/auth/csrf 200 in 56ms (compile: 27ms, proxy.ts: 24ms, render: 6ms)
+ POST /api/auth/callback/credentials? 200 in 162ms (compile: 10ms, proxy.ts: 9ms, render: 143ms)
+ GET /api/auth/session 200 in 115ms (compile: 8ms, proxy.ts: 71ms, render: 36ms)
+ GET / 200 in 286ms (compile: 6ms, proxy.ts: 30ms, render: 249ms)
+ GET /district/rangpur 200 in 141ms (compile: 21ms, proxy.ts: 31ms, render: 90ms)
+ GET /district/rangpur/taraganj 200 in 138ms (compile: 18ms, proxy.ts: 27ms, render: 93ms)
+ GET /district/rangpur/taraganj/polling 200 in 91ms (compile: 20ms, proxy.ts: 35ms, render: 36ms)
+ POST /district/rangpur/taraganj/polling 200 in 101ms (compile: 9ms, proxy.ts: 62ms, render: 30ms)
+[Server] Fetched 0 polling centers for taraganj
+ POST /district/rangpur/taraganj/polling 200 in 69ms (compile: 10ms, proxy.ts: 35ms, render: 24ms)
+ POST /district/rangpur/taraganj/polling 200 in 74ms (compile: 11ms, proxy.ts: 34ms, render: 28ms)
+[Server] Fetched 0 polling centers for taraganj
+ POST /district/rangpur/taraganj/polling 200 in 59ms (compile: 9ms, proxy.ts: 30ms, render: 19ms)
+ GET /district/rangpur/taraganj 200 in 95ms (compile: 14ms, proxy.ts: 28ms, render: 53ms)
+ GET /district/rangpur 200 in 112ms (compile: 15ms, proxy.ts: 22ms, render: 75ms)
+ GET / 200 in 121ms (compile: 6ms, proxy.ts: 17ms, render: 98ms)
+ GET /api/auth/session 200 in 103ms (compile: 32ms, proxy.ts: 54ms, render: 16ms)
+ GET /api/auth/session 200 in 120ms (compile: 27ms, proxy.ts: 34ms, render: 59ms)
+ GET /district/dinajpur 200 in 143ms (compile: 15ms, proxy.ts: 27ms, render: 100ms)
+✓ Compiled in 53ms
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ GET /district/dinajpur 200 in 380ms (compile: 124ms, proxy.ts: 29ms, render: 226ms)
+✓ Compiled in 157ms
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ GET /district/dinajpur 200 in 389ms (compile: 143ms, proxy.ts: 19ms, render: 227ms)
+✓ Compiled in 395ms
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ GET /district/dinajpur 200 in 351ms (compile: 196ms, proxy.ts: 21ms, render: 134ms)
+✓ Compiled in 44ms
+ GET /district/dinajpur 200 in 142ms (compile: 12ms, proxy.ts: 33ms, render: 96ms)
+✓ Compiled in 124ms
+ GET /district/dinajpur 200 in 134ms (compile: 13ms, proxy.ts: 31ms, render: 90ms)
+ GET /api/auth/session 200 in 157ms (compile: 41ms, proxy.ts: 49ms, render: 66ms)
+ GET /api/auth/session 200 in 98ms (compile: 14ms, proxy.ts: 59ms, render: 25ms)
+ GET /api/auth/session 200 in 83ms (compile: 31ms, proxy.ts: 32ms, render: 19ms)
+ GET /api/auth/session 200 in 81ms (compile: 10ms, proxy.ts: 49ms, render: 23ms)
+ GET /district/dinajpur 200 in 1137ms (compile: 27ms, proxy.ts: 53ms, render: 1057ms)
+ GET /api/auth/session 200 in 292ms (compile: 60ms, proxy.ts: 138ms, render: 94ms)
+ GET /api/auth/session 200 in 137ms (compile: 13ms, proxy.ts: 101ms, render: 23ms)
+ GET /district/dinajpur 200 in 1053ms (compile: 19ms, proxy.ts: 42ms, render: 992ms)
+ GET /api/auth/session 200 in 377ms (compile: 49ms, proxy.ts: 135ms, render: 193ms)
+ GET /api/auth/session 200 in 144ms (compile: 15ms, proxy.ts: 96ms, render: 33ms)
+ GET /api/auth/session 200 in 116ms (compile: 39ms, proxy.ts: 42ms, render: 35ms)
+ GET /api/auth/session 200 in 111ms (compile: 11ms, proxy.ts: 84ms, render: 16ms)
+ GET / 200 in 500ms (compile: 20ms, proxy.ts: 92ms, render: 388ms)
+ GET /api/auth/session 200 in 300ms (compile: 68ms, proxy.ts: 128ms, render: 104ms)
+ GET /api/auth/session 200 in 190ms (compile: 15ms, proxy.ts: 130ms, render: 44ms)
+✓ Compiled in 639ms
+ GET / 200 in 259ms (compile: 8ms, proxy.ts: 63ms, render: 187ms)
+ GET /district/thakurgaon 200 in 151ms (compile: 17ms, proxy.ts: 29ms, render: 105ms)
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ GET /district/thakurgaon/ranisankail 200 in 853ms (compile: 438ms, proxy.ts: 30ms, render: 386ms)
+✓ Compiled in 478ms
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 368ms
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+⨯ ReferenceError: upazilaName is not defined
+    at UpazilaMapDialog (src\components\UpazilaMapDialog.tsx:78:48)
+  76 |                     <DialogTitle>{mapData ? "Edit Upazila Map" : "Add Upazila Map"}</DialogTitle>
+  77 |                     <DialogDescription>
+> 78 |                         Configure the map for {upazilaName} Upazila
+     |                                                ^
+  79 |                     </DialogDescription>
+  80 |                 </DialogHeader>
+  81 |                 <Form {...form}> {
+  digest: '4217548191'
+}
+ GET /district/thakurgaon/ranisankail 200 in 1748ms (compile: 364ms, proxy.ts: 105ms, render: 1279ms)
+ GET /api/auth/session 200 in 168ms (compile: 43ms, proxy.ts: 48ms, render: 77ms)
+ GET /district/thakurgaon 200 in 172ms (compile: 18ms, proxy.ts: 55ms, render: 99ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 389ms
+ GET /district/thakurgaon 200 in 484ms (compile: 14ms, proxy.ts: 32ms, render: 439ms)
+ GET /api/auth/session 200 in 95ms (compile: 23ms, proxy.ts: 55ms, render: 18ms)
+ GET /api/auth/session 200 in 85ms (compile: 10ms, proxy.ts: 45ms, render: 30ms)
+ GET /api/auth/session 200 in 92ms (compile: 25ms, proxy.ts: 47ms, render: 20ms)
+ GET /api/auth/session 200 in 97ms (compile: 15ms, proxy.ts: 63ms, render: 19ms)
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+✓ Compiled in 471ms
+ GET /district/thakurgaon/ranisankail 200 in 1113ms (compile: 567ms, proxy.ts: 47ms, render: 499ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 276ms
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+⨯ ReferenceError: districtName is not defined
+    at DistrictMapDialog (src\components\DistrictMapDialog.tsx:75:48)
+  73 |                     <DialogTitle>{mapData ? "Edit District Map" : "Add District Map"}</DialogTitle>
+  74 |                     <DialogDescription>
+> 75 |                         Configure the map for {districtName} District
+     |                                                ^
+  76 |                     </DialogDescription>
+  77 |                 </DialogHeader>
+  78 |                 <Form {...form}> {
+  digest: '1631791810'
+}
+ GET /district/thakurgaon 200 in 1333ms (compile: 330ms, proxy.ts: 104ms, render: 899ms)
+ GET /api/auth/session 200 in 148ms (compile: 32ms, proxy.ts: 39ms, render: 77ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 232ms
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+⨯ ReferenceError: districtName is not defined
+    at DistrictMapDialog (src\components\DistrictMapDialog.tsx:75:48)
+  73 |                     <DialogTitle>{mapData ? "Edit District Map" : "Add District Map"}</DialogTitle>
+  74 |                     <DialogDescription>
+> 75 |                         Configure the map for {districtName} District
+     |                                                ^
+  76 |                     </DialogDescription>
+  77 |                 </DialogHeader>
+  78 |                 <Form {...form}> {
+  digest: '1631791810'
+}
+ GET /district/thakurgaon 200 in 1122ms (compile: 270ms, proxy.ts: 36ms, render: 815ms)
+ GET /api/auth/session 200 in 145ms (compile: 30ms, proxy.ts: 49ms, render: 65ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 282ms
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ GET /district/thakurgaon 200 in 1089ms (compile: 247ms, proxy.ts: 33ms, render: 808ms)
+ GET /api/auth/session 200 in 101ms (compile: 25ms, proxy.ts: 56ms, render: 21ms)
+ GET /api/auth/session 200 in 78ms (compile: 11ms, proxy.ts: 42ms, render: 24ms)
+✓ Compiled in 145ms
+ GET / 200 in 212ms (compile: 4ms, proxy.ts: 35ms, render: 172ms)
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ GET /district/thakurgaon 200 in 561ms (compile: 244ms, proxy.ts: 25ms, render: 292ms)
+ GET /district/thakurgaon/ranisankail 200 in 227ms (compile: 25ms, proxy.ts: 28ms, render: 174ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 128ms
+ GET / 200 in 493ms (compile: 11ms, proxy.ts: 50ms, render: 432ms)
+ GET /api/auth/session 200 in 59ms (compile: 15ms, proxy.ts: 25ms, render: 19ms)
+ GET /api/auth/session 200 in 48ms (compile: 6ms, proxy.ts: 32ms, render: 10ms)
+ GET / 200 in 125ms (compile: 4ms, proxy.ts: 16ms, render: 105ms)
+ GET /api/auth/session 200 in 77ms (compile: 21ms, proxy.ts: 40ms, render: 16ms)
+ GET /api/auth/session 200 in 73ms (compile: 10ms, proxy.ts: 41ms, render: 22ms)
+ GET /district/panchagarh 200 in 153ms (compile: 18ms, proxy.ts: 33ms, render: 102ms)
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ GET /district/panchagarh/atwari 200 in 525ms (compile: 224ms, proxy.ts: 35ms, render: 266ms)
+ GET /district/panchagarh/atwari/polling 200 in 97ms (compile: 25ms, proxy.ts: 32ms, render: 39ms)
+ POST /district/panchagarh/atwari/polling 200 in 94ms (compile: 15ms, proxy.ts: 43ms, render: 35ms)
+[Server] Fetched 0 polling centers for atwari
+ POST /district/panchagarh/atwari/polling 200 in 62ms (compile: 9ms, proxy.ts: 33ms, render: 20ms)
+ POST /district/panchagarh/atwari/polling 200 in 84ms (compile: 10ms, proxy.ts: 32ms, render: 42ms)
+[Server] Fetched 0 polling centers for atwari
+ POST /district/panchagarh/atwari/polling 200 in 64ms (compile: 20ms, proxy.ts: 26ms, render: 19ms)
+ GET /district/panchagarh/atwari 200 in 155ms (compile: 15ms, proxy.ts: 35ms, render: 105ms)
+ GET /district/panchagarh 200 in 126ms (compile: 16ms, proxy.ts: 34ms, render: 77ms)
+ GET / 200 in 202ms (compile: 6ms, proxy.ts: 38ms, render: 158ms)
+✓ Compiled in 219ms
+✓ Compiled in 131ms
+✓ Compiled in 196ms
+ GET /api/auth/session 200 in 80ms (compile: 24ms, proxy.ts: 38ms, render: 17ms)
+ GET /api/auth/session 200 in 65ms (compile: 9ms, proxy.ts: 32ms, render: 24ms)
+ GET / 200 in 495ms (compile: 7ms, proxy.ts: 36ms, render: 452ms)
+ GET /api/auth/session 200 in 75ms (compile: 26ms, proxy.ts: 26ms, render: 23ms)
+ GET /api/auth/session 200 in 82ms (compile: 9ms, proxy.ts: 42ms, render: 31ms)
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ GET /district/rangpur 200 in 585ms (compile: 207ms, proxy.ts: 26ms, render: 352ms)
+✓ Compiled in 137ms
+ GET /api/auth/session 200 in 734ms (compile: 154ms, proxy.ts: 543ms, render: 36ms)
+ GET /api/auth/session 200 in 677ms (compile: 121ms, proxy.ts: 413ms, render: 142ms)
+ GET /api/auth/session 200 in 391ms (compile: 48ms, proxy.ts: 305ms, render: 38ms)
+ GET /api/auth/session 200 in 179ms (compile: 23ms, proxy.ts: 128ms, render: 28ms)
+ GET / 200 in 1417ms (compile: 104ms, proxy.ts: 275ms, render: 1038ms)
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ GET /district/rangpur 200 in 874ms (compile: 359ms, proxy.ts: 39ms, render: 476ms)
+ GET / 200 in 551ms (compile: 26ms, proxy.ts: 186ms, render: 340ms)
+ GET /district/panchagarh 200 in 323ms (compile: 32ms, proxy.ts: 59ms, render: 232ms)
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ GET /district/panchagarh/tetulia 200 in 1463ms (compile: 335ms, proxy.ts: 34ms, render: 1094ms)
+ GET /district/panchagarh/tetulia/polling 200 in 470ms (compile: 320ms, proxy.ts: 38ms, render: 112ms)
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ POST /district/panchagarh/tetulia/polling 200 in 248ms (compile: 17ms, proxy.ts: 95ms, render: 136ms)
+[Server] Fetched 0 polling centers for tetulia
+ POST /district/panchagarh/tetulia/polling 200 in 112ms (compile: 17ms, proxy.ts: 57ms, render: 38ms)
+ POST /district/panchagarh/tetulia/polling 200 in 127ms (compile: 37ms, proxy.ts: 55ms, render: 34ms)
+[Server] Fetched 0 polling centers for tetulia
+ POST /district/panchagarh/tetulia/polling 200 in 83ms (compile: 14ms, proxy.ts: 43ms, render: 27ms)
+ GET /district/panchagarh/tetulia 200 in 172ms (compile: 16ms, proxy.ts: 22ms, render: 134ms)
+ GET / 200 in 195ms (compile: 6ms, proxy.ts: 27ms, render: 162ms)
+ GET /api/auth/session 200 in 120ms (compile: 31ms, proxy.ts: 47ms, render: 43ms)
+ GET /api/auth/session 200 in 86ms (compile: 11ms, proxy.ts: 61ms, render: 14ms)
+ GET /api/auth/session 200 in 161ms (compile: 55ms, proxy.ts: 78ms, render: 28ms)
+ GET /api/auth/session 200 in 145ms (compile: 39ms, proxy.ts: 90ms, render: 16ms)
+✓ Compiled in 371ms
+✓ Compiled in 263ms
+✓ Compiled in 310ms
+ GET /api/auth/session 200 in 198ms (compile: 74ms, proxy.ts: 78ms, render: 46ms)
+ GET /api/auth/session 200 in 171ms (compile: 19ms, proxy.ts: 135ms, render: 18ms)
+ GET / 200 in 1663ms (compile: 12ms, proxy.ts: 52ms, render: 1600ms)
+ GET /api/auth/session 200 in 264ms (compile: 41ms, proxy.ts: 152ms, render: 71ms)
+ GET /api/auth/session 200 in 227ms (compile: 29ms, proxy.ts: 151ms, render: 47ms)
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ GET /district/rangpur 200 in 1283ms (compile: 535ms, proxy.ts: 263ms, render: 485ms)
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ GET /district/rangpur/badarganj 200 in 675ms (compile: 305ms, proxy.ts: 35ms, render: 335ms)
+ GET /district/rangpur/badarganj/polling 200 in 477ms (compile: 358ms, proxy.ts: 34ms, render: 85ms)
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ POST /district/rangpur/badarganj/polling 200 in 213ms (compile: 25ms, proxy.ts: 83ms, render: 105ms)
+[Server] Fetched 0 polling centers for badarganj
+ POST /district/rangpur/badarganj/polling 200 in 110ms (compile: 21ms, proxy.ts: 62ms, render: 27ms)
+ POST /district/rangpur/badarganj/polling 200 in 116ms (compile: 20ms, proxy.ts: 52ms, render: 44ms)
+[Server] Fetched 0 polling centers for badarganj
+ POST /district/rangpur/badarganj/polling 200 in 134ms (compile: 23ms, proxy.ts: 52ms, render: 60ms)
+ GET /api/auth/session 200 in 127ms (compile: 31ms, proxy.ts: 66ms, render: 31ms)
+ GET /api/auth/session 200 in 132ms (compile: 32ms, proxy.ts: 71ms, render: 29ms)
+ GET /district/rangpur/badarganj 200 in 482ms (compile: 35ms, proxy.ts: 60ms, render: 387ms)
+ GET / 200 in 202ms (compile: 9ms, proxy.ts: 30ms, render: 163ms)
+ GET /api/auth/csrf 200 in 61ms (compile: 22ms, proxy.ts: 25ms, render: 14ms)
+ POST /api/auth/signout 200 in 145ms (compile: 18ms, proxy.ts: 57ms, render: 69ms)
+ GET / 200 in 814ms (compile: 17ms, proxy.ts: 24ms, render: 774ms)
+ GET /api/auth/session 200 in 54ms (compile: 9ms, proxy.ts: 33ms, render: 13ms)
+ GET /api/auth/session 200 in 72ms (compile: 27ms, proxy.ts: 23ms, render: 22ms)
+ GET /login 200 in 126ms (compile: 15ms, proxy.ts: 18ms, render: 92ms)
+ GET /api/auth/providers 200 in 56ms (compile: 29ms, proxy.ts: 17ms, render: 10ms)
+ GET /api/auth/csrf 200 in 67ms (compile: 14ms, proxy.ts: 28ms, render: 25ms)
+ POST /api/auth/callback/credentials? 200 in 242ms (compile: 18ms, proxy.ts: 38ms, render: 186ms)
+ GET /api/auth/session 200 in 106ms (compile: 11ms, proxy.ts: 72ms, render: 23ms)
+ GET / 200 in 264ms (compile: 26ms, proxy.ts: 36ms, render: 202ms)
+✓ Compiled in 543ms
+ GET / 200 in 221ms (compile: 8ms, proxy.ts: 36ms, render: 178ms)
+✓ Compiled in 422ms
+ GET /api/auth/session 200 in 115ms (compile: 30ms, proxy.ts: 38ms, render: 46ms)
+ GET /api/auth/session 200 in 124ms (compile: 35ms, proxy.ts: 65ms, render: 24ms)
+ GET / 200 in 806ms (compile: 14ms, proxy.ts: 52ms, render: 741ms)
+ GET /api/auth/session 200 in 131ms (compile: 39ms, proxy.ts: 56ms, render: 37ms)
+ GET /api/auth/session 200 in 190ms (compile: 24ms, proxy.ts: 84ms, render: 81ms)
+ GET /district/dinajpur 200 in 768ms (compile: 52ms, proxy.ts: 83ms, render: 634ms)
+ GET /district/dinajpur/birampur 200 in 433ms (compile: 51ms, proxy.ts: 47ms, render: 335ms)
+✓ Compiled in 649ms
+ GET /district/dinajpur/birampur 200 in 783ms (compile: 50ms, proxy.ts: 106ms, render: 626ms)
+ GET /district/dinajpur/birampur/polling 200 in 696ms (compile: 530ms, proxy.ts: 28ms, render: 139ms)
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ POST /district/dinajpur/birampur/polling 200 in 204ms (compile: 17ms, proxy.ts: 84ms, render: 104ms)
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 95ms (compile: 15ms, proxy.ts: 47ms, render: 32ms)
+ POST /district/dinajpur/birampur/polling 200 in 171ms (compile: 22ms, proxy.ts: 70ms, render: 79ms)
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 183ms (compile: 31ms, proxy.ts: 92ms, render: 60ms)
+ POST /district/dinajpur/birampur/polling 200 in 157ms (compile: 26ms, proxy.ts: 89ms, render: 43ms)
+ POST /district/dinajpur/birampur/polling 200 in 175ms (compile: 18ms, proxy.ts: 124ms, render: 33ms)
+ GET /district/dinajpur/birampur/polling 200 in 3.0s (compile: 100ms, proxy.ts: 152ms, render: 2.7s)
+ GET /api/auth/session 200 in 461ms (compile: 48ms, proxy.ts: 295ms, render: 117ms)
+ POST /district/dinajpur/birampur/polling 200 in 298ms (compile: 60ms, proxy.ts: 181ms, render: 57ms)
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 581ms (compile: 297ms, proxy.ts: 156ms, render: 128ms)
+ GET /api/auth/session 200 in 835ms (compile: 62ms, proxy.ts: 163ms, render: 610ms)
+ POST /district/dinajpur/birampur/polling 200 in 1258ms (compile: 291ms, proxy.ts: 655ms, render: 313ms)
+ GET /district/dinajpur/birampur 200 in 630ms (compile: 37ms, proxy.ts: 65ms, render: 528ms)
+ GET /api/auth/session 200 in 263ms (compile: 45ms, proxy.ts: 53ms, render: 166ms)
+ GET /api/auth/session 200 in 368ms (compile: 21ms, proxy.ts: 289ms, render: 57ms)
+ GET /district/dinajpur/birampur/polling 200 in 239ms (compile: 33ms, proxy.ts: 109ms, render: 96ms)
+ POST /district/dinajpur/birampur/polling 200 in 291ms (compile: 39ms, proxy.ts: 128ms, render: 123ms)
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 149ms (compile: 34ms, proxy.ts: 81ms, render: 33ms)
+ POST /district/dinajpur/birampur/polling 200 in 192ms (compile: 29ms, proxy.ts: 79ms, render: 83ms)
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 186ms (compile: 28ms, proxy.ts: 77ms, render: 81ms)
+ POST /district/dinajpur/birampur/polling 200 in 176ms (compile: 17ms, proxy.ts: 111ms, render: 47ms)
+ POST /district/dinajpur/birampur/polling 200 in 103ms (compile: 25ms, proxy.ts: 58ms, render: 19ms)
+ GET /district/dinajpur/birampur/polling 200 in 101ms (compile: 25ms, proxy.ts: 29ms, render: 47ms)
+ POST /district/dinajpur/birampur/polling 200 in 187ms (compile: 54ms, proxy.ts: 77ms, render: 56ms)
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 349ms (compile: 58ms, proxy.ts: 83ms, render: 208ms)
+ POST /district/dinajpur/birampur/polling 200 in 121ms (compile: 22ms, proxy.ts: 58ms, render: 41ms)
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 104ms (compile: 22ms, proxy.ts: 52ms, render: 29ms)
+ POST /district/dinajpur/birampur/polling 200 in 120ms (compile: 34ms, proxy.ts: 40ms, render: 46ms)
+ POST /district/dinajpur/birampur/polling 200 in 116ms (compile: 29ms, proxy.ts: 60ms, render: 26ms)
+ GET /district/dinajpur/birampur/polling 200 in 97ms (compile: 25ms, proxy.ts: 37ms, render: 35ms)
+ POST /district/dinajpur/birampur/polling 200 in 174ms (compile: 39ms, proxy.ts: 91ms, render: 43ms)
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 106ms (compile: 18ms, proxy.ts: 42ms, render: 46ms)
+ POST /district/dinajpur/birampur/polling 200 in 122ms (compile: 28ms, proxy.ts: 52ms, render: 41ms)
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 107ms (compile: 18ms, proxy.ts: 57ms, render: 32ms)
+ POST /district/dinajpur/birampur/polling 200 in 100ms (compile: 14ms, proxy.ts: 54ms, render: 32ms)
+ POST /district/dinajpur/birampur/polling 200 in 106ms (compile: 21ms, proxy.ts: 60ms, render: 25ms)
+✓ Compiled in 510ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 380ms (compile: 292ms, proxy.ts: 25ms, render: 63ms)
+ POST /district/dinajpur/birampur/polling 200 in 61ms (compile: 13ms, proxy.ts: 27ms, render: 21ms)
+✓ Compiled in 382ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 479ms (compile: 345ms, proxy.ts: 54ms, render: 80ms)
+ POST /district/dinajpur/birampur/polling 200 in 67ms (compile: 11ms, proxy.ts: 34ms, render: 22ms)
+✓ Compiled in 349ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 557ms (compile: 436ms, proxy.ts: 35ms, render: 86ms)
+ POST /district/dinajpur/birampur/polling 200 in 79ms (compile: 12ms, proxy.ts: 48ms, render: 19ms)
+✓ Compiled in 329ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 447ms (compile: 337ms, proxy.ts: 37ms, render: 73ms)
+ POST /district/dinajpur/birampur/polling 200 in 54ms (compile: 11ms, proxy.ts: 23ms, render: 20ms)
+✓ Compiled in 361ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 601ms (compile: 459ms, proxy.ts: 58ms, render: 85ms)
+✓ Compiled in 402ms
+ POST /district/dinajpur/birampur/polling 200 in 737ms (compile: 612ms, proxy.ts: 51ms, render: 74ms)
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 81ms (compile: 29ms, proxy.ts: 32ms, render: 19ms)
+ POST /district/dinajpur/birampur/polling 200 in 66ms (compile: 11ms, proxy.ts: 29ms, render: 26ms)
+✓ Compiled in 286ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 355ms (compile: 261ms, proxy.ts: 36ms, render: 58ms)
+ POST /district/dinajpur/birampur/polling 200 in 73ms (compile: 11ms, proxy.ts: 43ms, render: 19ms)
+✓ Compiled in 278ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 517ms (compile: 385ms, proxy.ts: 31ms, render: 101ms)
+ POST /district/dinajpur/birampur/polling 200 in 103ms (compile: 12ms, proxy.ts: 48ms, render: 43ms)
+✓ Compiled in 250ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 411ms (compile: 322ms, proxy.ts: 32ms, render: 56ms)
+ POST /district/dinajpur/birampur/polling 200 in 58ms (compile: 12ms, proxy.ts: 29ms, render: 16ms)
+✓ Compiled in 196ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 591ms (compile: 436ms, proxy.ts: 42ms, render: 113ms)
+ POST /district/dinajpur/birampur/polling 200 in 73ms (compile: 11ms, proxy.ts: 44ms, render: 18ms)
+✓ Compiled in 312ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 424ms (compile: 327ms, proxy.ts: 30ms, render: 66ms)
+ POST /district/dinajpur/birampur/polling 200 in 72ms (compile: 14ms, proxy.ts: 37ms, render: 21ms)
+✓ Compiled in 198ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 372ms (compile: 295ms, proxy.ts: 31ms, render: 46ms)
+ POST /district/dinajpur/birampur/polling 200 in 64ms (compile: 12ms, proxy.ts: 31ms, render: 21ms)
+✓ Compiled in 266ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 442ms (compile: 348ms, proxy.ts: 33ms, render: 61ms)
+ POST /district/dinajpur/birampur/polling 200 in 68ms (compile: 12ms, proxy.ts: 33ms, render: 23ms)
+✓ Compiled in 263ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 373ms (compile: 256ms, proxy.ts: 37ms, render: 80ms)
+ POST /district/dinajpur/birampur/polling 200 in 79ms (compile: 13ms, proxy.ts: 42ms, render: 24ms)
+✓ Compiled in 337ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 460ms (compile: 351ms, proxy.ts: 38ms, render: 71ms)
+ POST /district/dinajpur/birampur/polling 200 in 62ms (compile: 10ms, proxy.ts: 34ms, render: 18ms)
+✓ Compiled in 336ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 551ms (compile: 411ms, proxy.ts: 46ms, render: 94ms)
+ POST /district/dinajpur/birampur/polling 200 in 69ms (compile: 11ms, proxy.ts: 39ms, render: 19ms)
+✓ Compiled in 366ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 589ms (compile: 445ms, proxy.ts: 50ms, render: 94ms)
+ POST /district/dinajpur/birampur/polling 200 in 83ms (compile: 11ms, proxy.ts: 46ms, render: 26ms)
+✓ Compiled in 256ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 446ms (compile: 346ms, proxy.ts: 33ms, render: 68ms)
+ POST /district/dinajpur/birampur/polling 200 in 59ms (compile: 11ms, proxy.ts: 24ms, render: 24ms)
+✓ Compiled in 279ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 438ms (compile: 342ms, proxy.ts: 35ms, render: 61ms)
+ POST /district/dinajpur/birampur/polling 200 in 59ms (compile: 11ms, proxy.ts: 31ms, render: 16ms)
+✓ Compiled in 107ms
+ GET /district/dinajpur/birampur/polling 200 in 582ms (compile: 320ms, proxy.ts: 36ms, render: 226ms)
+✓ Compiled in 1589ms
+ GET /district/dinajpur/birampur/polling 200 in 1037ms (compile: 564ms, proxy.ts: 131ms, render: 342ms)
+✓ Compiled in 320ms
+✓ Compiled in 1285ms
+ GET /district/dinajpur/birampur/polling 200 in 778ms (compile: 454ms, proxy.ts: 60ms, render: 264ms)
+✓ Compiled in 313ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 737ms (compile: 553ms, proxy.ts: 55ms, render: 129ms)
+ POST /district/dinajpur/birampur/polling 200 in 105ms (compile: 16ms, proxy.ts: 48ms, render: 41ms)
+✓ Compiled in 332ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 707ms (compile: 572ms, proxy.ts: 40ms, render: 95ms)
+ POST /district/dinajpur/birampur/polling 200 in 112ms (compile: 18ms, proxy.ts: 63ms, render: 32ms)
+✓ Compiled in 368ms
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 461ms (compile: 361ms, proxy.ts: 32ms, render: 68ms)
+ POST /district/dinajpur/birampur/polling 200 in 69ms (compile: 9ms, proxy.ts: 38ms, render: 22ms)
+ GET /api/auth/session 200 in 179ms (compile: 55ms, proxy.ts: 48ms, render: 76ms)
+ GET /api/auth/session 200 in 140ms (compile: 21ms, proxy.ts: 69ms, render: 50ms)
+ GET /district/dinajpur/birampur/polling 200 in 2.3s (compile: 32ms, proxy.ts: 40ms, render: 2.2s)
+ GET /api/auth/session 200 in 139ms (compile: 35ms, proxy.ts: 62ms, render: 41ms)
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ POST /district/dinajpur/birampur/polling 200 in 1124ms (compile: 48ms, proxy.ts: 938ms, render: 137ms)
+ GET /api/auth/session 200 in 1106ms (compile: 60ms, proxy.ts: 980ms, render: 66ms)
+[Server] Fetched 0 polling centers for birampur
+ POST /district/dinajpur/birampur/polling 200 in 167ms (compile: 32ms, proxy.ts: 84ms, render: 51ms)
+ POST /district/dinajpur/birampur/polling 200 in 117ms (compile: 22ms, proxy.ts: 61ms, render: 34ms)
+✓ Compiled in 1550ms
+✓ Compiled in 651ms
+ GET /api/auth/session 200 in 193ms (compile: 29ms, proxy.ts: 114ms, render: 50ms)
+ GET /api/auth/session 200 in 199ms (compile: 52ms, proxy.ts: 104ms, render: 44ms)
+ GET / 200 in 418ms (compile: 19ms, proxy.ts: 49ms, render: 350ms)
+ GET / 200 in 486ms (compile: 22ms, proxy.ts: 67ms, render: 398ms)
+✓ Compiled in 135ms
+[33m[auth][warn][debug-enabled][0m Read more: https://warnings.authjs.dev
+ GET / 200 in 1270ms (compile: 383ms, proxy.ts: 48ms, render: 839ms)
+ GET / 200 in 758ms (compile: 7ms, proxy.ts: 105ms, render: 645ms)
+ GET / 200 in 529ms (compile: 10ms, proxy.ts: 117ms, render: 402ms)
+ GET / 200 in 315ms (compile: 12ms, proxy.ts: 111ms, render: 191ms)
+ GET /api/auth/session 200 in 127ms (compile: 36ms, proxy.ts: 47ms, render: 44ms)
+ GET /api/auth/session 200 in 128ms (compile: 35ms, proxy.ts: 70ms, render: 22ms)
+ GET /api/auth/csrf 200 in 65ms (compile: 23ms, proxy.ts: 30ms, render: 11ms)
+ POST /api/auth/signout 200 in 138ms (compile: 34ms, proxy.ts: 63ms, render: 41ms)
+ GET / 200 in 1119ms (compile: 15ms, proxy.ts: 14ms, render: 1089ms)
+ GET /api/auth/session 200 in 65ms (compile: 13ms, proxy.ts: 32ms, render: 20ms)
+ GET /api/auth/session 200 in 88ms (compile: 37ms, proxy.ts: 29ms, render: 22ms)
